@@ -114,3 +114,10 @@ export PATH="/home/gawad/.local/bin:$PATH"
 
 # Added by Antigravity CLI installer
 export PATH="/home/gawad-b/.local/bin:$PATH"
+
+# bun completions
+[ -s "/home/gawad-b/.bun/_bun" ] && source "/home/gawad-b/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
