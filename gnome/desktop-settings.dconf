@@ -41,6 +41,8 @@ toggle-fullscreen=['F11']
 [desktop/peripherals/touchpad]
 accel-profile='flat'
 send-events='enabled'
+speed=0.61038961038961048
+tap-to-click=true
 two-finger-scrolling-enabled=true
 
 [desktop/peripherals/mouse]
@@ -65,7 +67,7 @@ name='Kitty'
 toggle-application-view=@as []
 
 [shell]
-favorite-apps=['org.gnome.Nautilus.desktop', 'helium.desktop', 'app.zen_browser.zen.desktop', 'dacode.desktop', 'claude-desktop-unofficial.desktop', 'chrome-fmgjjmmmlfnkbppncabfkddbjimcfncm-Default.desktop', 'chatgpt.desktop', 'org.gnome.TextEditor.desktop', 'chrome-agimnkijcaahngcdmfeangaknmldooml-Default.desktop', 'io.github.shehawey.whatsapp.desktop', 'chrome-aghbiahbpaijignceidepookljebhfak-Default.desktop', 'dev.vencord.Vesktop.desktop', 'com.microsoft.VSCode.desktop']
+favorite-apps=['org.gnome.Nautilus.desktop', 'helium.desktop', 'app.zen_browser.zen.desktop', 'dacode.desktop', 'claude-desktop-unofficial.desktop', 'chrome-gdfaincndogidkdcdkhapmbffkckdkhn-Default.desktop', 'chrome-fmgjjmmmlfnkbppncabfkddbjimcfncm-Default.desktop', 'chatgpt.desktop', 'org.gnome.TextEditor.desktop', 'chrome-agimnkijcaahngcdmfeangaknmldooml-Default.desktop', 'io.github.shehawey.whatsapp.desktop', 'chrome-aghbiahbpaijignceidepookljebhfak-Default.desktop', 'dev.vencord.Vesktop.desktop', 'com.microsoft.VSCode.desktop', 'chrome-fcgdpaemdckjieodcmmlpohbimhkjcob-Default.desktop']
 
 [desktop/input-sources]
 sources=[('xkb', 'us'), ('xkb', 'ara')]
