@@ -31,7 +31,7 @@ declare -A step_help=(
   [packages]='dnf packages from packages/dnf.txt, full ffmpeg'
   [flatpaks]='Flathub apps from packages/flatpak.txt'
   [dotfiles]='back up conflicting files, then stow every config package'
-  [tools]='Starship, Claude Code, dacode, Oh My Zsh, tmux plugins, npm/pipx tools'
+  [tools]='Starship, dacode, Oh My Zsh, tmux plugins, npm/pipx tools'
   [shell]='make zsh the login shell'
   [themes]='MacTahoe cursors, wallpapers, font cache'
   [grub]='Elegant Mojave GRUB theme'
@@ -227,12 +227,6 @@ step_tools() {
   fi
 
   # Zed is a Flatpak now (packages/flatpak.txt).
-
-  if have claude || [ -x "$HOME/.local/bin/claude" ]; then
-    info 'Claude Code already installed'
-  else
-    curl -fsSL https://claude.ai/install.sh | bash
-  fi
 
   # dacode, my editor: the RPM from its latest GitHub release. The "latest"
   # page redirects to the tag, which names the asset -- no API, no rate limit.
@@ -503,7 +497,7 @@ main() {
 
 ${bold}Still up to you:${reset}
   - Log out and back in: loads new extensions, zsh and the docker group.
-  - Sign in where needed: tailscale up, gh auth login, claude.
+  - Sign in where needed: tailscale up, gh auth login.
   - Not automated (no reliable installer): codex, agy, hermes, rtk, cua-driver.
   - GPU drivers are not installed; on an NVIDIA laptop install akmod-nvidia yourself.
 
