@@ -44,7 +44,6 @@ claude-desktop-unofficial
 chatgpt
 steam-devices
 mpv
-# WhatsApp is my own build (whatsapp-for-fedora), installed by bootstrap.sh
 
 # --- multimedia (RPM Fusion; ffmpeg itself is swapped in by bootstrap.sh)
 libavcodec-freeworld
@@ -63,7 +62,6 @@ gtk4-devel
 libadwaita-devel
 mutter-devkit
 geoclue2
-webkitgtk6.0-devel
 python3-pillow
 gstreamer1-plugins-base
 gstreamer1-plugins-good

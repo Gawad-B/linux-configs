@@ -614,19 +614,6 @@ g("librewolf", """
 """)
 
 # ---------- communication / web apps ----------
-g("whatsapp", """
-...#####...
-.##.....##.
-.#.......#.
-#..##.....#
-#..#......#
-#...#.....#
-#....##...#
-#.........#
-.#.......#.
-##.....##..
-#..#####...
-""")
 g("discord", """
 .##.....##.
 ###########
@@ -984,7 +971,6 @@ ICONS = {
     "chromium-browser": "chromium", "chromium": "chromium",
     "firefox": "firefox", "org.mozilla.firefox": "firefox",
     "io.gitlab.librewolf-community": "librewolf",
-    "io.github.shehawey.whatsapp": "whatsapp",
     "dev.vencord.Vesktop": "discord", "discord": "discord",
     "chrome-fmgjjmmmlfnkbppncabfkddbjimcfncm-Default": "gmail",
     "chatgpt": "chatgpt", "chrome-cadlkienfkclaiaibeoongdcgmdikeeg-Default": "chatgpt",

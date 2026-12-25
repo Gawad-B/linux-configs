@@ -31,7 +31,7 @@ declare -A step_help=(
   [packages]='dnf packages from packages/dnf.txt, full ffmpeg'
   [flatpaks]='Flathub apps from packages/flatpak.txt'
   [dotfiles]='back up conflicting files, then stow every config package'
-  [tools]='Starship, Claude Code, dacode, WhatsApp, Oh My Zsh, tmux plugins, npm/pipx tools'
+  [tools]='Starship, Claude Code, dacode, Oh My Zsh, tmux plugins, npm/pipx tools'
   [shell]='make zsh the login shell'
   [themes]='MacTahoe cursors, wallpapers, font cache'
   [grub]='Elegant Mojave GRUB theme'
@@ -242,24 +242,6 @@ step_tools() {
     tag=$(curl -fsSLI -o /dev/null -w '%{url_effective}' https://github.com/Gawad-B/dacode/releases/latest)
     tag=${tag##*/tag/}
     sudo dnf install -y "https://github.com/Gawad-B/dacode/releases/download/$tag/dacode-${tag#v}-1.x86_64.rpm"
-  fi
-
-  # WhatsApp: my own lightweight build (public repo, so no GitHub login).
-  # Plain HTTPS rather than `gh repo clone`, which follows gh's git protocol
-  # setting and fails on a machine without SSH keys.
-  # A failure here must not end the step early, or Oh My Zsh and the rest
-  # below would be skipped; GIT_TERMINAL_PROMPT=0 stops git from waiting for a
-  # username if the repo is ever unreachable.
-  if [ -x "$HOME/.local/bin/whatsapp" ]; then
-    info 'WhatsApp already installed'
-  elif { [ -d "$HOME/Coding/whatsapp-for-fedora/.git" ] \
-         || { mkdir -p "$HOME/Coding" && GIT_TERMINAL_PROMPT=0 git clone -q \
-              https://github.com/Gawad-B/whatsapp-for-fedora.git "$HOME/Coding/whatsapp-for-fedora"; }; } \
-       && make -C "$HOME/Coding/whatsapp-for-fedora" autostart >/dev/null; then
-    # `autostart` also runs `install`: built, installed, and started hidden at login.
-    info 'WhatsApp built and installed (starts hidden at login)'
-  else
-    warn 'WhatsApp could not be cloned or built; the rest of this step continues'
   fi
 
   # --keep-zshrc: .zshrc is already linked from this repo by the dotfiles step.

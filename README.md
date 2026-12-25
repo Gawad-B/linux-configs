@@ -30,7 +30,7 @@ Already have a clone? Run it from there instead:
 | `packages` | everything in [`packages/dnf.txt`](packages/dnf.txt), plus RPM Fusion's full ffmpeg |
 | `flatpaks` | [`packages/flatpak.txt`](packages/flatpak.txt) from Flathub (enabling Flathub first); sets LocalSend to close to the tray |
 | `dotfiles` | backs up any file in the way, then stows every config package (incl. LocalSend's start-hidden-at-login entry) |
-| `tools` | Starship, Claude Code, dacode, my [WhatsApp build](https://github.com/Gawad-B/whatsapp-for-fedora) (starts hidden at login), Oh My Zsh + plugins, tmux plugins, npm and pipx tools |
+| `tools` | Starship, Claude Code, dacode, Oh My Zsh + plugins, tmux plugins, npm and pipx tools |
 | `shell` | makes zsh the login shell |
 | `themes` | MacTahoe cursors, wallpapers, font cache |
 | `grub` | the Elegant Mojave GRUB theme |
@@ -85,7 +85,6 @@ Each directory mirrors its destination below `$HOME`; for example,
 - `git` — Git identity and preferences
 - `alacritty`, `kitty`, `fastfetch`, `starship`, `tmux`, `btop` — terminal tooling
 - `nvim`, `vscode`, `zed` — editor configuration
-- `wireplumber` — stops WirePlumber remembering a volume for WhatsApp, which once left every WhatsApp sound at 0% or 5%
 - `gtk-theme` — the Rosepine Dark GTK theme (installed, not active)
 
 Files are linked individually (`stow --no-folding`), never whole directories,

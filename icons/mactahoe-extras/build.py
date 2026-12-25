@@ -62,7 +62,6 @@ ALIASES = {
     "chrome-kidfiilpilhbcocjhfkpdmecfkpifleh-Default.desktop": "notion",
     "chrome-lodlkdfmihgonocnmddehnfgiljnadcf-Default.desktop": "twitter",  # X logo
     "sklauncher.desktop": "minecraft",
-    "io.github.shehawey.whatsapp": "whatsapp",
 }
 # Per-launcher tweaks for generated icons.
 #   knockout: the art is a logo on a flat backdrop; drop the backdrop, treat as a logo

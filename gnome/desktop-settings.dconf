@@ -67,7 +67,7 @@ name='Kitty'
 toggle-application-view=@as []
 
 [shell]
-favorite-apps=['org.gnome.Nautilus.desktop', 'helium.desktop', 'app.zen_browser.zen.desktop', 'dacode.desktop', 'claude-desktop-unofficial.desktop', 'chrome-gdfaincndogidkdcdkhapmbffkckdkhn-Default.desktop', 'chrome-fmgjjmmmlfnkbppncabfkddbjimcfncm-Default.desktop', 'chatgpt.desktop', 'org.gnome.TextEditor.desktop', 'chrome-agimnkijcaahngcdmfeangaknmldooml-Default.desktop', 'io.github.shehawey.whatsapp.desktop', 'chrome-aghbiahbpaijignceidepookljebhfak-Default.desktop', 'dev.vencord.Vesktop.desktop', 'com.microsoft.VSCode.desktop', 'chrome-fcgdpaemdckjieodcmmlpohbimhkjcob-Default.desktop']
+favorite-apps=['org.gnome.Nautilus.desktop', 'helium.desktop', 'app.zen_browser.zen.desktop', 'dacode.desktop', 'claude-desktop-unofficial.desktop', 'chrome-gdfaincndogidkdcdkhapmbffkckdkhn-Default.desktop', 'chrome-fmgjjmmmlfnkbppncabfkddbjimcfncm-Default.desktop', 'chatgpt.desktop', 'org.gnome.TextEditor.desktop', 'chrome-agimnkijcaahngcdmfeangaknmldooml-Default.desktop', 'chrome-aghbiahbpaijignceidepookljebhfak-Default.desktop', 'dev.vencord.Vesktop.desktop', 'com.microsoft.VSCode.desktop', 'chrome-fcgdpaemdckjieodcmmlpohbimhkjcob-Default.desktop']
 
 [desktop/input-sources]
 sources=[('xkb', 'us'), ('xkb', 'ara')]
